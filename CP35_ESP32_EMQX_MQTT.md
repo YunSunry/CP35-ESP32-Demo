@@ -55,7 +55,8 @@ https://espressif.github.io/arduino-esp32/package_esp32_index.json
 4. 打开 Tools → Board → Boards Manager。
 5. 搜索 `esp32`。
 6. 安装 Espressif Systems 发布的 ESP32 开发板包 3.x。
-<img width="1907" height="1005" alt="ESP32" src="https://github.com/user-attachments/assets/55640c74-dd6d-4b4b-8d15-d046d513bd14" />
+<img width="1907" height="1005" alt="ESP32" src="https://github.com/user-attachments/assets/0287bccd-3ba0-41c8-b654-a9dff7b6c0b8" />
+
 
 
 ### 2.2 安装 MQTT 库
@@ -64,7 +65,8 @@ https://espressif.github.io/arduino-esp32/package_esp32_index.json
 2. 搜索 `PubSubClient`。
 3. 选择版本 `2.8.0`。
 4. 点击 Install。
-<img width="1205" height="530" alt="MQTT" src="https://github.com/user-attachments/assets/bfcaa8d0-6754-4014-85c8-be4d4fb7b1a8" />
+<img width="1205" height="530" alt="MQTT" src="https://github.com/user-attachments/assets/fa09a40b-c30b-4ed0-a104-6039ba389585" />
+
 
 
 BLE 库由 ESP32 开发板包提供，无需单独安装。
@@ -77,7 +79,8 @@ BLE 库由 ESP32 开发板包提供，无需单独安装。
 - Port：选择 ESP32 对应的 COM 端口
 - Partition Scheme：`Huge APP`
 - Serial Monitor Baud Rate：`115200`
-<img width="1920" height="991" alt="开发板" src="https://github.com/user-attachments/assets/184546f1-236a-4109-bfbf-2f8d4718e896" />
+<img width="1920" height="991" alt="开发板" src="https://github.com/user-attachments/assets/090b0b6c-a49c-49c9-9c34-5fd6332d4510" />
+
 
 
 ---
@@ -130,11 +133,10 @@ QoS 选择 `0`，点击 `Subscribe`。
 - MQTTX Web 使用 WSS 8084。
 - 两端必须订阅和发布相同的 Topic。
 - EMQX 公共 Broker 是公开测试环境，不要上传密码或敏感信息。
-
-<img width="1873" height="895" alt="ScreenShot_2026-11-09_165709_422" src="https://github.com/user-attachments/assets/d4eb7882-fedb-41bb-a82a-a4d92ee6fb0d" />
-<img width="1751" height="895" alt="连接页面" src="https://github.com/user-attachments/assets/20b27c82-410b-4329-b5aa-1d1e1b5473df" />
-<img width="917" height="884" alt="设置2" src="https://github.com/user-attachments/assets/e7538875-edc7-479e-bdcf-b841a971d632" />
-
+  
+<img width="1873" height="895" alt="ScreenShot_2026-11-09_165709_422" src="https://github.com/user-attachments/assets/1477539c-043d-4625-b6dc-bf200a9dd4a6" />
+<img width="917" height="884" alt="设置2" src="https://github.com/user-attachments/assets/92623a6a-d4d8-4f62-9a0a-446298d1ef3a" />
+<img width="1751" height="895" alt="连接页面" src="https://github.com/user-attachments/assets/472991dc-4117-4d77-a3ee-adad59f3afde" />
 
 ---
 
@@ -484,7 +486,8 @@ dxsmart/cp35/gateway_7f3a91/telemetry
 }
 ```
 
-<img width="1920" height="902" alt="MQTT接收结果" src="https://github.com/user-attachments/assets/600e3fc4-5bae-4b5b-a9d4-4e1c6283fc9e" />
+<img width="1920" height="902" alt="MQTT接收结果" src="https://github.com/user-attachments/assets/50c613ca-e667-40a7-ae05-98a486fcc382" />
+
 
 
 ### 5.4 测试完成
