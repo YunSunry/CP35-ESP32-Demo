@@ -55,7 +55,7 @@ https://espressif.github.io/arduino-esp32/package_esp32_index.json
 4. 打开 Tools → Board → Boards Manager。
 5. 搜索 `esp32`。
 6. 安装 Espressif Systems 发布的 ESP32 开发板包 3.x。
-   <img width="1907" height="1005" alt="ESP32" src="https://github.com/user-attachments/assets/55640c74-dd6d-4b4b-8d15-d046d513bd14" />
+<img width="1907" height="1005" alt="ESP32" src="https://github.com/user-attachments/assets/55640c74-dd6d-4b4b-8d15-d046d513bd14" />
 
 
 ### 2.2 安装 MQTT 库
